@@ -1,12 +1,99 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-11-29",
+      "label": "Sunday, November 29, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring suppliers",
+          "summary": "Filed Friday in California federal court, the countersuit claims Apple is \"unlawfully pressuring vendors\" not to work on OpenAI's upcoming AI devices and that a former employee took OpenAI device plans back to Apple. It escalates Apple's July suit alleging OpenAI stole iPhone-maker secrets; Apple calls the countersuit a distraction, and its original case is set for trial in July 2027.",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "techcrunch.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "GPT-6 designs proteins that bind real drug targets in lab tests",
+          "summary": "In a Nov 24 preprint with partner Onava, OpenAI reports 35 of 322 GPT-6.2-designed minibinders bound their intended targets (PD-L1, IL-7Rα, TrkA, VEGF-A, IL-17A), a 10.9% hit rate, with redesigned antibody fragments binding at 66–70%. A general-purpose reasoning model, not a specialist biology model, produced designs that worked in the wet lab, though OpenAI itself calls it a proof of concept, below specialist-model hit rates.",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "source": "openai.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Amodei: AI should never govern society, and recursive self-improvement may need limits",
+          "summary": "In a long Nov 25 X post replying to an Axios report, Anthropic's CEO called the idea that he wants humans to \"surrender human free will\" to AI \"absurd,\" writing \"we should never sacrifice legitimacy or self-determination at the altar of efficiency or security.\" He said \"we may want limits\" on recursive self-improvement, and that Claude should not build successive frontier models fully autonomously.",
+          "url": "https://x.com/DarioAmodei/status/2125656399392690605",
+          "source": "x.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "OpenAI starts alpha-testing Private Inference, so it can't see your prompts while models run",
+          "summary": "Sam Altman announced Nov 25 that a small group of business customers is testing Private Inference, which runs prompts on confidential-computing hardware so data stays encrypted during processing, not just after. It is the second half of OpenAI Private Intelligence, announced at DevDay; no models, pricing or general-availability date disclosed, but for finance teams it is the missing piece for putting sensitive numbers through frontier models.",
+          "url": "https://x.com/sama/status/2125638790593274259",
+          "source": "x.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Three labs on three continents drop open-weight models in a single day",
+          "summary": "Within about a day of each other, Korea's Krafton (Raon-1 mini), Germany's Aleph Alpha (Kolibri 1.1) and Ant Group's inclusionAI (Ling-3.2-air) all posted open-weight mixture-of-experts models to Hugging Face under permissive commercial licences. Frontier-adjacent capability keeps spreading well beyond the usual US labs, which matters for any team weighing self-hosted models.",
+          "url": "https://www.quadradigitalsolutions.com/daily-ai-briefing",
+          "source": "quadradigitalsolutions.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Vena: 73% of finance teams with AI in production say it has paid off, but trust is still thin",
+          "summary": "Vena's Q3 2026 pulse report (475 finance professionals, surveyed mid-September) finds 34% report a significant return from AI and another 39% some return, yet 55% of those using AI-generated financial outputs review them closely before acting. Report production and dashboards saw the clearest gains in Q3, and the top adoption driver is simply AI being built into tools teams already use.",
+          "url": "https://www.venasolutions.com/blog/ai-adoption-in-finance-pulse-report",
+          "source": "venasolutions.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Gartner: cost control tops CFOs' 2027 priorities, but they feel underprepared on AI skills",
+          "summary": "In Gartner's survey of 100 CFOs, published Nov 23, cost optimization was the most common No. 1 priority for the first half of 2027 (17%), with building digital and AI skills within finance next at 12%. CFOs feel underprepared in three of their five top areas, including data quality and AI skills, and 35% call managing the growth and unpredictability of enterprise AI costs an execution challenge.",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-23-gartner-survey-finds-cfos-focused-on-finance-efficiency-cost-optimization",
+          "source": "gartner.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Chargebee launches Arc, agentic finance agents that audit contracts and chase cash",
+          "summary": "Announced Nov 18, the Arc platform's agents handle contract ingestion, receivables and revenue recognition: reading a signed contract into a billing setup, drafting collection replies, and tracing how each amendment changed revenue. Every action is shown, cited and held for review before anything is committed, with a full audit trail, plus an Agent Studio workspace for custom agents.",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/chargebee-launches-ai-agents-that-help-audit-contracts-and-collect-cash/",
+          "source": "pymnts.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "Procol automates source-to-pay for India's banks with 40+ AI agents",
+          "summary": "Procol's AI-native procurement platform, now deployed at KFintech, CRISIL and Home Credit, runs more than 40 specialised agents over source-to-pay workflows, claiming up to 10% cost savings and much faster procurement cycles. Built for RBI-aligned vendor oversight, it keeps continuous vendor-risk checks and an audit-ready approval trail, so evidence of control accumulates as work happens.",
+          "url": "https://www.cioandleader.com/procol-automates-source-to-pay-for-indias-bfsi-sector-with-rbi-aligned-vendor-oversight/",
+          "source": "cioandleader.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Novo wires AI across banking, payroll, tax and credit for 250,000 small businesses",
+          "summary": "Launched Nov 17, Novo's AI layer lets small-business owners search transactions in plain language, get spending recommendations via its Agent API, and use AI-assisted tax preparation and filing, with payroll, cards and credit in the same view. Novo says its customers' spending on AI tools rose 493% between November 2024 and June 2026.",
+          "url": "https://ncfacanada.org/novo-ai-banking-platform-small-business/",
+          "source": "ncfacanada.org"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "label": "Saturday, November 28, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
