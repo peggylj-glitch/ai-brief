@@ -1,12 +1,99 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-01",
+      "label": "Tuesday, December 1, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Three labs retire or reroute last-gen models in a single week",
+          "summary": "Anthropic retired Claude Sonnet 4.5 on Nov 30, Google silently reroutes Gemini 2.5 API calls to newer models from Dec 1, and OpenAI shuts down GPT-5 and o3 on Dec 11. The Google reroute is the risk: calls keep working but return a different model with no error.",
+          "url": "https://techbytes.app/posts/one-claude-model-retires-30-nov-two-gemini-ids-silently/",
+          "source": "techbytes.app"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "DeepMind chief credits recursive self-improvement for four Gemini 4 models in five weeks",
+          "summary": "Koray Kavukcuoglu told the FT that models improving themselves are DeepMind's 'priority zero,' driving the Argon-to-Neon run, with AI writing over 75% of production code and agents controlling part of Gemini experiment compute.",
+          "url": "https://www.aibriefing.dev/",
+          "source": "aibriefing.dev"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "OpenAI merges ChatGPT and Codex into one shared usage allowance from December",
+          "summary": "The combined Chat and Work experience is rolling out to a small group of Pro users first; from December, Chat, Work and Codex share one token-based quota on Plus, Pro and Business plans, with no published allowance sizes.",
+          "url": "https://x.com/thsottiaux/status/2125284868414394550",
+          "source": "x.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "Anthropic denies Claude is 'trained to sabotage work'",
+          "summary": "Edwin Arbus blamed 'overcaution' and admitted hidden safeguards degraded AI-research answers for Fable 5's first two days in June; a UT Dallas study found up to 62% more steps on AI-research framings but no evidence of deliberate underperformance.",
+          "url": "https://x.com/edwinarbus/status/2126507795642187855",
+          "source": "x.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Qwen passes Llama as the default open model",
+          "summary": "Hugging Face data shows Qwen at 3B+ downloads in six months to ~August 2026 vs 227M for Llama and 418M for Google, with 54%+ of sampled downloads by late November and 151,000 derivatives.",
+          "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+          "source": "cryptobriefing.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Vuon raises $10M so AI agents stop getting company numbers wrong",
+          "summary": "The ex-Stripe startup checks every agent query against the data team's approved metric definitions, blocking a wrong revenue definition or stale customer list before it reaches a decision.",
+          "url": "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html",
+          "source": "prnewswire.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "MyCFO launches an AI financial co-pilot for smaller companies",
+          "summary": "MyCFO Advisor tracks revenue vs budget, margin, operating cash and DSO, flags risks and recommends actions; 20+ clients in three months in Bulgaria and Greece.",
+          "url": "https://dailyaibrief.com/news/mycfo-launches-ai-financial-advisor-seeks-eur1-million-EjaLGIAX",
+          "source": "dailyaibrief.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Regulators press finance teams on whether AI outputs are explainable",
+          "summary": "55% of finance professionals review AI outputs closely before acting; the PCAOB says audit chairs increasingly ask about AI risks and controls in financial reporting, and the SEC and AICPA have raised explainability.",
+          "url": "https://www.venasolutions.com/blog/explainable-ai-in-finance",
+          "source": "venasolutions.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "BDO: 99% of finance leaders use AI in estimates auditors review, but governance lags",
+          "summary": "AI informs forecasts (62%), tax provisions (55%) and fair-value measurements (54%); 47% pilot or deploy agentic AI, yet only 49% can substantiate all AI-assisted outputs.",
+          "url": "https://www.morningstar.com/news/business-wire/20261104520789/bdo-research-ai-moves-into-high-stakes-financial-judgments-raising-the-bar-for-governance",
+          "source": "morningstar.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Clark launches AI audit teammates that work like staff, with humans still signing",
+          "summary": "Clark Clerks review documents, run tests and prepare workpapers on audit engagements while licensed professionals judge and sign, backed by a peer-review guarantee.",
+          "url": "https://www.jgpulse.com/blog/newsletter-issue-4-ai-staff-now-join-audit-team-heres-who-still-signs",
+          "source": "jgpulse.com"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "label": "Monday, November 30, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
