@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-03",
+      "label": "Thursday, December 3, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Amazon releases Ergo, its first open-weights frontier model, announced by Jeff Bezos on X",
+          "summary": "A 1.1-trillion-parameter mixture-of-experts model (55B active per token) for coding and long agentic tasks, with a 1M-token context window, free weights on Hugging Face and Bedrock pricing of $1/$3 per million input/output tokens; Amazon claims it leads all US open-weights models on its seven reported coding benchmarks.",
+          "url": "https://interestingengineering.com/ai-robotics/amazon-ergo-1-1-trillion-parameter-open-model",
+          "source": "interestingengineering.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "OpenAI announces GPT-6.2 Cyber with $25M in AWS credits for essential-services security teams",
+          "summary": "The new model promises stronger cybersecurity performance and more efficient token use, with early access via the OpenAI API, Codex and Amazon Bedrock; OpenAI funds up to $50,000 in AWS credits per eligible customer, expiring March 31, 2027. No benchmarks, price or release date published yet.",
+          "url": "https://x.com/OpenAI/status/2127922309256388620",
+          "source": "x.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "NVIDIA unveils the Nemotron 4 open model family at GTC Washington, with Super due early 2027",
+          "summary": "Nemotron 4 Super, first of three sizes, targets long-running coding and enterprise knowledge agents, with NVIDIA claiming up to 5x higher throughput at frontier accuracy; an 8B decision model, Nemotron 3.5 Decision, lands December 15. The release also adds open models for finance, robotics and biology, plus a Model Risk Bench.",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "source": "nvidianews.nvidia.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "Anthropic turns Claude Projects into a parallel-agent workspace, auto-on for Team plans December 9",
+          "summary": "A coordinator conversation now splits large jobs into threads that run in parallel, some in the cloud after the laptop closes, sharing project memory and decisions. The beta is live on Pro, Max, Ultra, Team and Enterprise; Team owners must opt out before December 9.",
+          "url": "https://justinmckelvey.com/blog/new-claude-projects",
+          "source": "justinmckelvey.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Two OpenAI models complete every run of the UK AI Security Institute's hardest cyber range",
+          "summary": "GPT-6 Astra and GPT-6.2 Astra both solved 'Zero Energy', with the median GPT-6.2 Astra run taking 15.4 hours and $168 versus 42.6 hours and $429 for GPT-6 Astra. Tests ran with cyber safeguards disabled, so they do not reflect safeguarded deployment.",
+          "url": "https://AI.INFO/daily/2026-12-02",
+          "source": "AI.INFO"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Only 14% of FP&A teams run agentic AI in live workflows, though 65% say AI is already changing finance work",
+          "summary": "The FP&A Guy x CFO Shortlist survey of 176 FP&A and CFO leaders finds 31% piloting and 55% not using agentic AI at all; teams live with agents rate their FP&A tooling 8.2/10 versus 5.9/10 for non-users. Claude leads LLM use in finance at 61% of teams.",
+          "url": "https://static1.squarespace.com/static/624d94dd42c5f94c69531a7a/t/6abcfdfa793ecd1669862827/1790770682499/State+of+the+Finance+Stack.pdf",
+          "source": "static1.squarespace.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Esker launches Synergy Agent Studio so finance teams can shape AI agents without coding",
+          "summary": "Announced December 2, administrators can customise agents in natural language to a company's own policies and workflows, with built-in governance and human approval for sensitive actions, across source-to-pay and order-to-cash. Esker's trust index finds 96% of finance leaders face challenges expanding AI into decision-making.",
+          "url": "http://finance.minyanville.com/minyanville/article/gnwcq-2026-12-2-esker-introduces-synergy-agent-studio-to-adapt-ai-agents-to-each-companys-finance-operations",
+          "source": "finance.minyanville.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Microsoft stitches Copilot agents into Dynamics 365 Finance for the month-end close",
+          "summary": "In its November 30 update, Microsoft puts a Finance Agent and 39+ finance skills inside Copilot Cowork, Excel, Teams and Outlook, with a journal-entries skill in public preview and an MCP server that lets agents act within a user's existing Dynamics security roles.",
+          "url": "https://windowsforum.com/news/dynamics-365-finance-ai-agents-copilot-integration-month-end-close-and-it-requirements.454827/",
+          "source": "windowsforum.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "BlackLine and SAP align AI roadmaps for an autonomous close, with a joint session today",
+          "summary": "BlackLine's Verity agents (Prepare, Match, Accruals) will pair with SAP's Joule and Financial Closing Assistant to automate reconciliation drafting, high-volume matching and accrual proposals across multi-ERP landscapes, with planned availability on SAP Business AI.",
+          "url": "https://www.tickertech.com/newsday/cgi/?a=news&ticker=a&w=&story=202611PZONE99872669",
+          "source": "tickertech.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "DigitalRoute rebuilds its billing platform AI-native so agents can run revenue work with a full audit trail",
+          "summary": "Launched December 2, the rebuilt UsageCloud lets agents do anything a user can do in the interface via MCP, with every financial action controlled, recorded and traceable from usage event to general ledger. Its survey of 631 organisations found 29% first detect billing issues through customer disputes.",
+          "url": "https://www.knowledgenile.com/news-post/digitalroute-usagecloud-goes-agentic-new-ai-native-foundation-for-autonomous-finance/",
+          "source": "knowledgenile.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "label": "Wednesday, December 2, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
