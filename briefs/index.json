@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-04",
+      "label": "Friday, December 4, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Google launches Gemini 4 Live and Gemini 4 Live Translate, cutting voice latency to 0.39 seconds",
+          "summary": "Announced December 2, Gemini 4 Live is over 3x faster to first audio than Gemini 3.8 Live and scores 79.6% on Tau Voice v2 with high thinking, adding proactive video and 2,000 preset voices; Live Translate covers 70+ languages and nearly halves translation startup time. Both are in the Gemini app and API now and will power Google's smart glasses launching December 10.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "source": "blog.google"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "Anthropic brings Claude inside corporate data centers for the first time via AWS AI Factories",
+          "summary": "Announced December 2 at AWS re:Invent, Claude (Opus, Sonnet, Haiku) now runs on dedicated inference infrastructure inside a customer's own facility through Bedrock, with AWS Nitro v7 isolation so neither Amazon nor Anthropic can access customer data. AWS also launched Claude Managed Agents for Bedrock.",
+          "url": "https://alphasignal.ai/news/anthropic-brings-claude-inside-corporate-data-centers-for-the-first-time",
+          "source": "alphasignal.ai"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum encryption",
+          "summary": "Announced November 30, the models discovered an algorithm that could break two lattice-based standards (ML-KEM and ML-DSA) meant for a quantum future, but the attack needs vastly more computation than the best known attacks, which are already far beyond practical reach, and no existing quantum computer could run it.",
+          "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+          "source": "smithsonianmag.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "OpenAI launches GPT-6.1 Sol, near-GPT-6 Astra intelligence at a lower cost",
+          "summary": "Launched at OpenAI Dev Day on December 1, GPT-6.1 Sol succeeds GPT-6 Sol and is available to Plus, Pro, Business, Enterprise and Edu users in ChatGPT Work and Codex, plus the API, but not yet in Chat. OpenAI claims it nearly matches GPT-6 Astra on agentic coding, computer use and professional work while costing significantly less.",
+          "url": "https://turbo.gadgets360.com/en/ai/openai-gpt-6-1-sol-ai-model-launch-capabilities-cost-efficiency-pricing-availability-news-12117860",
+          "source": "turbo.gadgets360.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "xAI rolls out a memory feature for Grok, personalising replies from past chats",
+          "summary": "Announced December 3, Grok can now remember details from previous conversations to tailor its responses. xAI has not said whether the memory is on by default or how users can view or delete what Grok remembers.",
+          "url": "https://turbo.gadgets360.com/en/ai/grok-memory-feature-personalised-responses-past-conversations-xai-rolling-out-8194774?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo",
+          "source": "turbo.gadgets360.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Noah and Catena launch an Agentic Finance Platform for autonomous treasury, payroll and payments",
+          "summary": "Launched December 3, the platform lets AI agents run end-to-end finance operations (supplier onboarding, invoice processing, cross-border payroll, treasury settlements) under a governance layer where CFOs set spending limits and approval thresholds agents cannot override. It is already in use with over 200 customers.",
+          "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd",
+          "source": "ffnews.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Vic.ai launches VicCard 2.0, an AI corporate card that codes every charge as it happens",
+          "summary": "Announced December 3, the card reads, matches, checks and codes each charge within minutes of purchase, with a confidence score per suggestion, so finance reviews charges instead of reconstructing them at month-end; it also adds AI-reviewed reimbursements with payout. Available now in the US to Vic.ai customers.",
+          "url": "https://nynewscast.com/every-charge-understood-vic-ai-introduces-viccard-2-0-316628/",
+          "source": "nynewscast.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "AccountsIQ launches ChatGPT and Claude connectors so finance teams can query the ledger in plain language",
+          "summary": "Available December 3, the MCP-based connectors let finance staff ask Claude or ChatGPT for group P&L, balance sheet and trial balance data across entities, with automatic currency conversion, and stage budget updates for user confirmation before anything posts. The expense connector also generates board packs and manages claims and approvals in-chat.",
+          "url": "https://ffnews.com/news/accountsiq-group-brings-its-finance-and-expense-software-to-claude-and-chatgpt-w-9a348056",
+          "source": "ffnews.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "Hackett Group data: accounts payable leads finance AI adoption at 33% scaling, while the close lags at 7%",
+          "summary": "In Hackett's 2026 study, 33% of organisations are scaling AI in accounts payable, ahead of planning and forecasting at 19%, while general accounting and close sits at 7% scaling (23% piloting) and consolidation and external reporting at 7% and 4%. AI ranked the fourth finance priority for 2026, up from sixteenth in 2025.",
+          "url": "https://www.codebridge.tech/articles/ai-in-finance-processes",
+          "source": "codebridge.tech"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "UK finance leaders put digital transformation first, with 41.5% already using AI for board packs and variance analysis",
+          "summary": "In AccountingWEB's Accounting Excellence insight report, digital transformation tops the CFO agenda for 68.4% of in-house finance team entrants, and 41.5% use AI to summarise monthly performance, draft management-account commentary and run automated reconciliation checks, with human verification before anything reaches the board.",
+          "url": "https://www.accountingweb.co.uk/business/finance-strategy/digital-transformation-tops-the-cfo-agenda",
+          "source": "accountingweb.co.uk"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "label": "Thursday, December 3, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
