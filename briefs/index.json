@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-05",
+      "label": "Saturday, December 5, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "MiniMax launches M4, a 2.74-trillion-parameter open-weight flagship built for Chinese chips",
+          "summary": "Released December 3, M4 activates 66B parameters per token across a 1M-token context and tops open-weight agent rankings on day one, while serving at 1,589 tokens/sec per chip on Huawei's Ascend 950DT; downloadable weights follow in a few weeks after safety checks.",
+          "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+          "source": "x.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "Alibaba opens Qwen4-35B-A3B, the first small Qwen 4 model, under Apache 2.0",
+          "summary": "Released December 4, the natively multimodal MoE model has 35B total parameters with only 3B active, a 1M-token context, and day-one support across Hugging Face runtimes, so it runs on a single GPU.",
+          "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+          "source": "x.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Mistral's Crashtral predicts a full vehicle crash in seconds, its first physics foundation model",
+          "summary": "The 1.5B-parameter model, trained on 40,000+ crash simulations, compresses a vehicle mesh into a few thousand tokens and returns full frontal-crash deformation in seconds instead of up to 24 hours of simulation.",
+          "url": "https://x.com/MistralAI/status/2128490064321679480",
+          "source": "x.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "Google releases MedGemma 2, an open health AI that runs offline on a phone",
+          "summary": "Built on Gemma 4, MedGemma 2 comes in a 26B server variant and an E4B version that runs fully offline on phones, moving from medical Q&A toward clinical workflows with source-grounded answers.",
+          "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+          "source": "x.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "NSA and eight tech giants jointly push post-quantum migration after undisclosed AI discoveries",
+          "summary": "On December 2 the NSA urged immediate acceleration to NIST post-quantum standards, citing AI-company disclosures affecting some cryptography in use; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call the same day, while agencies stressed there is no immediate, widespread threat.",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "source": "anthropic.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "EY: 77% of tax and finance leaders now expect AI agents to help tax, but only 16% have the data to run them",
+          "summary": "In EY's 2026 Tax and Finance Operations Survey of 1,600 leaders across 30 jurisdictions, expectations jumped from 21% a year ago, yet 64% name insufficient AI-ready data the biggest barrier and 71% still rate their AI maturity as nascent or exploratory.",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/11/ai-ambition-outpaces-data-readiness-in-tax-and-finance-functions-ey-study-finds",
+          "source": "ey.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "DigitalRoute rebuilds UsageCloud as an AI-native platform with agents traceable to the general ledger",
+          "summary": "Launched December 2, the platform lets agents run revenue-critical work via MCP with every action logged as human or machine, backed by a 631-organisation study finding 29% of firms only discover billing errors through customer disputes.",
+          "url": "https://ffnews.com/news/digitalroute-usagecloud-goes-agentic-new-ai-native-foundation-for-autonomous-fin-5f725701",
+          "source": "ffnews.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "FP&A survey: 65% say AI is already changing finance work, but only 14% run agentic AI live",
+          "summary": "The FP&A Guy and CFO Shortlist surveyed 176 FP&A and CFO leaders and found the strongest predictor of adoption is whether tools they already own offer it; Claude leads among finance teams at 61% usage, ahead of ChatGPT at 38%.",
+          "url": "https://static1.squarespace.com/static/624d94dd42c5f94c69531a7a/t/6abcfdfa793ecd1669862827/1790770682499/State+of+the+Finance+Stack.pdf",
+          "source": "squarespace.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "BlackLine's AI reconciliation agent wins fast adoption: 98% of its proposals accepted with no edits",
+          "summary": "On its Q3 2026 call, BlackLine said about a quarter of entitled customers had adopted Verity Prepare within ten weeks of general availability, with reviewers accepting roughly 98% of AI-proposed reconciliations unchanged.",
+          "url": "https://www.thestateofplay.ai/practice/financial-close-and-revenue-recognition",
+          "source": "thestateofplay.ai"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Ramp's own finance team runs capital planning, variance analysis and the close on AI agents",
+          "summary": "A December 2 deep dive describes Ramp's 'finance intelligence' layer mapping GL accounts to operational meaning, powering agents that handle board reporting and the close with a fraction of the headcount a company its size would normally need.",
+          "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "source": "pragmaticengineer.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "label": "Friday, December 4, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
