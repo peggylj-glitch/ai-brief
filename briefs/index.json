@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-06",
+      "label": "Sunday, December 6, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Claude's Riemann Hypothesis proof passes machine verification as mathematicians race to understand it",
+          "summary": "Anthropic mathematician Levent Alpöge announced on Nov 20 that he and Claude had produced a 17.4-million-line Lean proof of the Riemann Hypothesis; independent checkers verified all 175,000 modules within 48 hours, and the proof has since been shrunk to about 113,000 lines, but no human-readable write-up exists yet and the Clay $1M prize remains undecided.",
+          "url": "https://spectrum.ieee.org/riemann-ai-proof",
+          "source": "spectrum.ieee.org"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "Cognition raises over $3B at a $78B valuation as Devin's revenue run-rate tops $1.4B",
+          "summary": "Announced Dec 3, the third raise of 2026 triples its May valuation ($26B in May, $48B in September, $78B now); daily merged Devin pull requests are up 95% since September, and the company launched Devin Bots and Devin Security 2.0 alongside the round.",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "source": "cognition.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Zhipu's GLM-5.4 brings a Loop Transformer flagship to its API at $1.40/$4.40 per million tokens",
+          "summary": "Launched Dec 2, the model reuses 28 base layers in a loop, claims capability comparable to 2–3T-parameter models, adds vision input and a 1M-token context at the same price as GLM-5.3; open weights are planned, not yet released.",
+          "url": "https://capylaunch.com/news/models/glm-5-4",
+          "source": "capylaunch.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "Intuit and OpenAI open-source NightFalcon, an agent harness for cross-service security reviews",
+          "summary": "Released Dec 3 under Apache 2.0, NightFalcon coordinates agents inside Claude Code, Codex or Cursor to trace authorization and business-logic flaws across repositories; Intuit says 87% of its closed findings were confirmed vulnerabilities that were fixed.",
+          "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+          "source": "intuit.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Anthropic publishes its Claude loss curves and argues loss alone can't pace the frontier",
+          "summary": "Chief scientist Jared Kaplan's Dec 4 post answers OpenAI's Nov 22 proposal for loss-based limits, showing near-identical losses can hide large capability gaps (Claude 3.5/3.6/3.7 Sonnet score 130/133/140 on its internal index) and that most 2026 Claude models trained on under 1e26 FLOPs; OpenAI's Mark Chen replied on X the same day, welcoming shared metrics.",
+          "url": "https://theparameter.ai/a/anthropic-pretraining-loss-curve/",
+          "source": "theparameter.ai"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Noah and Catena launch an agentic finance platform that lets agents pay suppliers and run payroll under human-set rules",
+          "summary": "Launched Dec 3, the platform lets AI agents onboard suppliers, process invoices, execute supplier payments and cross-border payroll, and handle treasury settlements, with money moving only under deterministic controls agents can't override; already in use by a 200+ customer cohort.",
+          "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd",
+          "source": "ffnews.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Payhawk's Winter '26 Edition hands expenses, procurement and AP to AI agents",
+          "summary": "Launched Dec 1, the Financial Controller Agent reads receipts, codes and approves in-policy spend, the Procurement Agent turns one-line requests into policy-checked approvals in under an hour median (vs ~15 hours), and around €100M of supplier invoices a month are now auto-matched to purchase orders.",
+          "url": "https://payhawk.com/blog/payhawk-ai-agents-take-4-million-chases-off-finance-teams",
+          "source": "payhawk.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Precoro's new Purchasing Agent turns a chat message into a compliant purchase order",
+          "summary": "Launched Dec 3, the agent applies company purchasing policies and negotiated supplier prices, consolidates requests from the same supplier into fewer orders, and sits in Precoro's five-stage intake-to-pay AI Crews for mid-market companies.",
+          "url": "https://www.finopotamus.com/post/new-ai-agent-in-precoro-s-lineup-now-for-purchase-orders",
+          "source": "finopotamus.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "Herix launches Aispect Continuous, an AI service that audits accounting, HR and contract data around the clock",
+          "summary": "Launched Dec 2 in Tokyo, the platform connects accounting, expense, bank, HR and contract data, maps relationships between people, companies, payments and dates, and runs recurring checks with evidence for staff; AI-generated receipts were 70.8% of detected fakes at one expense service by mid-May 2026.",
+          "url": "https://www.startupresearcher.com/news/herix-launches-aispect-continuous-audit-platform",
+          "source": "startupresearcher.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "December FP&A index: AI assistants pick Anaplan first for enterprise planning, Workday Adaptive surging",
+          "summary": "Gane's December 2026 index asked 14 AI assistants which FP&A software an enterprise should buy; Anaplan leads with 44% of first picks, Workday Adaptive Planning jumped to 25% (from 11% in November), and Pigment holds 10%.",
+          "url": "https://www.gane.ai/index/finance/planning/fpa-platforms/enterprise",
+          "source": "gane.ai"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "label": "Saturday, December 5, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
