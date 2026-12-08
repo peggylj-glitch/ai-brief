@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-08",
+      "label": "Tuesday, December 8, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "OpenAI, Microsoft, Nvidia and Notion launch an Interoperable Context working group",
+          "summary": "In a joint open letter on Dec 7, the four companies pledged to make agent context portable: knowledge bases, skills, plugins, instructions and documents built in one agent should work in another, building on MCP, AGENTS.md, Agent Skills and Agent Plugins. Conversation histories, memories and personalization are explicitly excluded, and there is no spec or timeline yet; Anthropic is notably absent.",
+          "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source": "siliconangle.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "OpenAI says an unreleased model disproved the smooth 4D Poincaré conjecture",
+          "summary": "Announced Dec 4 in six manuscripts in OpenAI's public math repo, the claim is that the model constructed exotic four-spheres, settling the last open case of a problem dating to 1904; Nature reported Dec 5 that independent review has only just begun. The papers are not peer-reviewed, and OpenAI's own pull request says the Lean formalization was not run as part of the submission, so this is a claim, not a theorem.",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "source": "nature.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Meta launches Muse in the EU, three months after its US debut",
+          "summary": "From Dec 7, adults 18 and over across the EU (and Switzerland) can use Meta's personal AI agent on iOS, Android, muse.ai and WhatsApp, free with paid plans, with local launch partners including trivago, Carrefour and Accor. Meta says Muse will reach its AI glasses in the EU in the months ahead; its post says users can toggle whether chats train Meta's AI but never states the default.",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/",
+          "source": "pymnts.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "NeurIPS 2026 opens in Sydney as the largest ML conference ever",
+          "summary": "The 40th NeurIPS opened Dec 6 at Sydney's ICC, running through Dec 12 with satellites in Atlanta and Paris, after a record 30,709 submissions yielded 7,900 accepted papers (25.7%). Early themes from the program: recursive agents, self-distillation and faster inference, with the field shifting from building bigger models to models improving themselves.",
+          "url": "https://que.com/machine-learnings-biggest-week-just-opened-in-sydney-and-the-research-arriving-there-says-the-field-has-changed/",
+          "source": "que.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Google puts Gemini 4 Neon in Search AI Mode for Pro and Ultra subscribers",
+          "summary": "Announced Dec 4, Neon is now a selectable model in AI Mode's dropdown for Google AI Pro and Ultra subscribers globally, for harder multi-step questions with fresh web links, while Hydrogen stays the default. Google CEO Sundar Pichai said Dec 5 that Neon has passed 100 trillion cumulative API tokens, faster than any earlier Google model.",
+          "url": "https://www.gadgets360.com/ai/news/google-gemini-4-neon-available-ai-mode-paid-subscribers-uses-12428351/amp",
+          "source": "gadgets360.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "IBM: companies expect AI token spending to rise 49% in 2027, and finance must police the bill",
+          "summary": "An IBM study released Dec 7 (1,000 senior executives, Oxford Economics, Aug-Sept) finds token spend rising 49% on average next year, with nearly two-thirds of organizations planning to expand AI's decision-making authority in 2027. The cost-control angle: 80% of generative AI use cases can run on simpler models whose tokens cost a tenth as much as the most sophisticated ones.",
+          "url": "https://www.cfodive.com/news/ai-token-spending-rise-49percent-2027-ibm/876607/",
+          "source": "cfodive.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Gartner: 54% of finance leaders will fund 2027 AI increases with SG&A headcount cuts",
+          "summary": "In Gartner's Nov 30 release (150 finance executives, Aug 2026), 92% of organizations are raising AI budgets 15-16% on average, but 54% plan to pay for it through SG&A headcount and cost reductions, and 70% expect AI automation to cut SG&A headcount next year. Gartner warns that cutting staff before AI workflows mature risks bottlenecks and lost institutional knowledge.",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining",
+          "source": "gartner.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Finance teams adopted AI faster than they learned to measure it",
+          "summary": "A Dec 8 analysis of the year's finance surveys finds the same gap everywhere: KPMG has active AI use in finance at 75% (up from 30% in 2024) with 71% saying ROI meets or exceeds expectations, yet Deloitte finds only 21% report clear, measurable value and just 14% have fully integrated AI agents, while Thomson Reuters finds only 18% of organizations track AI ROI at all.",
+          "url": "https://medium.com/@toolpotion/finance-teams-adopted-ai-faster-than-they-learned-to-measure-it-64177219e6b3",
+          "source": "medium.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "Unit4's 2027 finance AI plan: workforce data into forecasts, approvals inside Teams",
+          "summary": "Published Dec 3, the vendor blueprint argues payroll and staffing data should feed financial forecasts directly, with continuous driver-based planning and scenario modeling replacing annual budget cycles, and approvals and the drift from batch month-end close running inside Microsoft Teams. It is a vendor roadmap, not audited customer outcomes, and it only works if HR, timesheet and project data are clean and mapped.",
+          "url": "https://windowsforum.com/news/unit4s-2027-finance-ai-plan-workforce-forecasting-teams-approvals-and-trial-deadline.455407/",
+          "source": "windowsforum.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Tech Mahindra: a monthly finance card reconciliation now takes 15 minutes, down from 8 hours",
+          "summary": "At its Dec 7 AI Day, the company said AI has compressed its own finance operations, with a monthly card-reconciliation task falling from eight hours to 15 minutes and its IT service desk saving about 175 person-days a month. The same presentation warned AI is compressing revenue from traditional software services, with all large deals now including AI.",
+          "url": "https://www.financialstandard.com/tech/tech-mahindra-flags-ai-led-revenue-compression",
+          "source": "financialstandard.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "Monday, December 7, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
