@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-10",
+      "label": "Thursday, December 10, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Google opens its Gemini business agent to rival models, starting with Claude",
+          "summary": "Rolled out globally Dec 9, Workspace admins can now run Claude Opus 5.5 and Sonnet 5.5 inside Google's Gemini agent alongside Gemini models, with OpenAI models entering preview next week. Google also launched \"Minis,\" task-specific subagents for recurring work like onboarding and reporting.",
+          "url": "https://model-gate.com/en/news/google-gemini-business-agent-anthropic-openai-models-128/",
+          "source": "model-gate.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "Anthropic launches Claude Explore, a shared gallery for artifacts",
+          "summary": "Launched in beta Dec 9, Explore lets Team and Enterprise users find and remix artifacts coworkers shared, with a public page anyone can browse without logging in at claude.ai/explore. It is not available in the EU or UK.",
+          "url": "https://x.com/claudeai/status/2130738235211129256",
+          "source": "x.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Anthropic bans using Claude to break widely used cryptography",
+          "summary": "Announced Dec 8, the updated usage policy bars developing new or improved methods to break standard or post-quantum cryptography, with safeguards live on Opus 5.5, Fable 5.2 and Mythos 5.2, and applying even to vetted researchers in its Cyber Verification Program. It follows a Dec 5 joint statement with OpenAI that their unreleased models found weaknesses in internet cryptography.",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source": "techcrunch.com"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "OpenAI publishes its first per-query energy and water accounting for ChatGPT",
+          "summary": "Published Dec 9, the study of July 2026 queries puts a typical ChatGPT or Codex query at 0.33 Wh of electricity, about 15 seconds of TV, with the average at 2.9 Wh because a small share of heavy jobs dominates. Median direct water use was 0.002 mL per query; the figures exclude training, API traffic and data center construction.",
+          "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+          "source": "datacenterdynamics.com"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Meta's Muse agent comes to Messenger and Facebook, passing 10 million users",
+          "summary": "Announced Dec 9 by chief AI officer Alexandr Wang, Muse now works inside Messenger chats and Messenger on Facebook, after Instagram DMs last month and WhatsApp earlier. It can plan, set reminders, shop and book travel without leaving the chat.",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "source": "techcrunch.com"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "AI token spending set to rise 49% in 2027, but almost no one owns the bill",
+          "summary": "An IBM study published Dec 7 (1,000 senior executives, with Oxford Economics) finds companies expect token spending to rise 49% on average in 2027, yet 57% either do not monitor token use or track it without formal limits, and only 3% have a senior executive accountable for token cost and value.",
+          "url": "https://www.cfodive.com/news/ai-token-spending-rise-49percent-2027-ibm/876607/",
+          "source": "cfodive.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Bain: CFOs must manage AI agents like employees",
+          "summary": "In a Dec 8 CFO Dive interview, Bain senior partner Michael Heric said every agent should have an owner, a budget and a cost center, like staff issued corporate cards. Bain's survey of 150 finance leaders found only 23% assign both a budget and an owner to each agent, while 77% reported unexpected agent costs.",
+          "url": "https://www.cfodive.com/news/cfos-manage-ai-agents-employees-bain-company-cost-roi-survey/876604/",
+          "source": "cfodive.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Match Group CFO: finance owns AI cost guardrails, operators own the how",
+          "summary": "In a Dec 8 interview, CFO Steve Bailey said a vendor quietly switched a business unit to a model costing twice as much, burning its monthly AI budget in a week; the old model was good enough for 90% of tasks at half the price. Match Group now runs an AI gateway tracking usage by function and employee, with an AI Council setting limits.",
+          "url": "https://www.thedailyupside.com/cfo/technology-cfo/what-match-group-cfo-steve-bailey-tinder-hinge-dating-wants-from-his-relationship-with-ai/",
+          "source": "thedailyupside.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "CFOs talk up AI agents on earnings calls but stay quiet on job cuts",
+          "summary": "A Datarails study released Dec 9, analyzing 400 earnings-call transcripts from 200 large US companies, finds CFO mentions of AI agents tripled from 3% in 2025 to 9% in 2026, yet only 1% linked AI to slower hiring. Mentions of AI token costs quadrupled, from 1% to 4%.",
+          "url": "https://www.prnewswire.com/news-releases/cfos-talk-up-ai-agents-but-stay-quiet-on-job-cuts-datarails-study-finds-302961761.html",
+          "source": "prnewswire.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Lensing launches chat and seven AI agents that run finance work in its ERP",
+          "summary": "Announced Dec 9, the AI-native ERP vendor added agents for AP bills, bank matching, close checklists, financial statements, revenue checks and board reports, plus a Live Sandbox that lets agents test workflows against live production data without touching the books.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418169/0/en/lensing-launches-chat-and-seven-ai-agents-that-let-finance-teams-direct-the-erp-instead-of-operating-it.html",
+          "source": "globenewswire.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "label": "Wednesday, December 9, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
