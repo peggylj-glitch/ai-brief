@@ -1,12 +1,99 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "title": "The AI Brief",
   "description": "A daily digest of frontier AI and AI in enterprise finance.",
   "editions": [
     {
+      "date": "2026-12-17",
+      "label": "Thursday, December 17, 2026",
+      "latest": true,
+      "items": [
+        {
+          "n": 1,
+          "section": "frontier",
+          "headline": "Google releases Gemini Live Duplex 1, a voice model that sees, listens and talks at once",
+          "summary": "Announced Dec 16 alongside Gemini Live 1, Duplex 1 is Google's first full-duplex model: it keeps watching camera or screen video while speaking, can interject mid-thought, and debuts at No. 1 on the Artificial Analysis Speech-to-Speech Index, with Live 1 at No. 3. Both are in Google AI Studio and the Live Interactions API, and Live 1 is rolling out in the Gemini app, though Duplex is English-optimized and the benchmark lead is Google-reported via Artificial Analysis.",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "source": "9to5google.com"
+        },
+        {
+          "n": 2,
+          "section": "frontier",
+          "headline": "Google launches Gemini Titanium, a frontier cyber model restricted to vetted defenders",
+          "summary": "Announced Dec 16, Titanium is Google's first dedicated cybersecurity frontier model, covering vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, security operations and AI red teaming. Access is limited to approved critical-infrastructure operators, allied governments and authorized red teams through the new Fairwind Beacon tier at $6/$30 per million tokens, so its state-of-the-art claims cannot yet be tested by outsiders.",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source": "techcrunch.com"
+        },
+        {
+          "n": 3,
+          "section": "frontier",
+          "headline": "Perplexity open-sources Hydra 1 Flash, a 321B research model trained to work in agent teams",
+          "summary": "Released Dec 16 under an MIT license, Hydra 1 Flash is post-trained from GLM-5.3-Flash with multi-agent reinforcement learning so teams of agents divide web research, message each other and check citations. Perplexity says a single agent ranks first among open-weight models on Vals AI's Legal Research Bench v2 at less than half the base model's per-task cost, with finance research among the generalization tests, though its headline team scores come from its own WANDR benchmark.",
+          "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+          "source": "perplexity.ai"
+        },
+        {
+          "n": 4,
+          "section": "frontier",
+          "headline": "OpenAI's claimed Beal's conjecture proof passes an independent Lean check, with a caveat",
+          "summary": "OpenAI's Dec 14 manuscript claims a proof of Beal's conjecture, and MIT mathematician Andrew Sutherland reported Dec 15 that the accompanying Lean formalization, 925 modules and over 176,000 lines, passed every check he ran, including kernel replay by two checkers. The formal proof differs from the paper's written argument, which remains unreviewed, so this is a verified formal statement, not yet a confirmed human-readable solution.",
+          "url": "https://theparameter.ai/a/openai-beal-conjecture-lean-check/",
+          "source": "theparameter.ai"
+        },
+        {
+          "n": 5,
+          "section": "frontier",
+          "headline": "Decision models arrive as a category: Gemini Decision 2 ties for first, NVIDIA open-sources its rival",
+          "summary": "Google's Dec 15 Gemini Decision 2 scores fixed choices instead of writing text, ties for first on the Artificial Analysis Decision Index at 79 (up 13 points), answers in 120-170 ms across text, image, audio, video and PDF, and costs $0.10 per million input tokens with free output. NVIDIA shipped the open 8B Nemotron 3.5 Decision the same day for agent routing and policy checks, a pattern finance teams can use for cheap classification and approval gating before a large model is called.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?ref=globalfeed.ai",
+          "source": "blog.google"
+        },
+        {
+          "n": 6,
+          "section": "finance",
+          "headline": "Nucleus: no interviewed finance team runs AI-drafted journal entries in production yet",
+          "summary": "Its Dec 16 research on AI in the financial close found adoption concentrated in assistive work such as variance commentary and transaction matching, with none of the interviewed organizations using AI-drafted entries in production and none reporting measured AI gains in the close. Modern close platforms cut cycles 40-90%, but Nucleus warns the AI increment only pays if preparation savings beat review, correction and exception work, so buyers should test on their own close data before expanding authority.",
+          "url": "https://nucleusresearch.com/research/single/building-trust-in-ai-for-the-financial-close/",
+          "source": "nucleusresearch.com"
+        },
+        {
+          "n": 7,
+          "section": "finance",
+          "headline": "Monk expands AI Playbooks for collections as CFOs demand hard ROI",
+          "summary": "Announced Dec 16, Monk's accounts-receivable playbooks now build from a plain-English prompt for scheduled follow-ups, inbound customer emails, completed calls and paid invoices, with preview on a single invoice and holiday pauses. The pitch is measurable cash: Bain found 83% of CFOs plan to raise AI budgets over 15% in two years while only 37% in a McKinsey survey saw positive EBIT contribution, making DSO one of the few finance AI returns that shows up directly.",
+          "url": "https://lifestyle.q923radio.com/story/639127/as-cfos-push-for-hard-roi-from-ai-monk-expands-ai-playbooks-to-pull-cash-forward-in-collections/",
+          "source": "lifestyle.q923radio.com"
+        },
+        {
+          "n": 8,
+          "section": "finance",
+          "headline": "Datarails: only 9% of large-company CFOs mentioned AI agents on 2026 earnings calls",
+          "summary": "Analyzing 400 transcripts from 200 of the largest US companies, Datarails found mentions of AI agents rose from 3% to 9% of CFOs and token-cost mentions from 1% to 4%, while 23% mentioned data centers. Only two CFOs linked AI to slower hiring, and Datarails' line for FP&A is that AI is showing up as a cost before it shows up as savings, with teams unable to bridge AI savings the way they bridge budget variances.",
+          "url": "https://www.cfo.com/news/ai-references-mostly-absent-from-earnings-calls-as-costs-outpace-savings/879069/",
+          "source": "cfo.com"
+        },
+        {
+          "n": 9,
+          "section": "finance",
+          "headline": "MillTech: 77% of UK corporates expect AI to make FX decisions without human approval within three years",
+          "summary": "Its 2026 survey of 250 senior UK finance decision-makers, reported Dec 16, found 90% now hedge forecastable currency risk, up from 78% in 2025, and 9% already permit AI FX or hedging decisions without explicit approval. Integration with treasury systems and banks (20%), cybersecurity (17%) and model governance (15%) are the top barriers, so treasury autonomy is arriving before the control stack is settled.",
+          "url": "https://ibsintelligence.com/ibsi-news/uk-firms-seek-smarter-technology-to-manage-currency-risk-study-shows/",
+          "source": "ibsintelligence.com"
+        },
+        {
+          "n": 10,
+          "section": "finance",
+          "headline": "Frontline brings AI invoice and payroll agents to K-12 school finance teams",
+          "summary": "Announced Dec 16, Frontline's Invoice Agent expands to California school districts after San Antonio ISD reported 90% of traditional invoices moving through in under 30 seconds including human review, versus about three minutes before, with estimated savings up to 400 hours a year for a large district. Its Texas Payroll Expense Reallocation tool finds post-payroll funding corrections for review or rule-based automation, a close analogue for charter-network AP and payroll accounting.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422551/0/en/frontline-education-brings-its-k-12-system-of-intelligent-action-to-life-with-four-new-ai-tools.html",
+          "source": "globenewswire.com"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "label": "Wednesday, December 16, 2026",
-      "latest": true,
+      "latest": false,
       "items": [
         {
           "n": 1,
