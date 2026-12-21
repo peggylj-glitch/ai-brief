@@ -1,12 +1,186 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2026-12-22",
+   "label": "Tuesday, December 22, 2026",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at flat prices, with rerouting safeguards",
+     "summary": "Released Dec 21 across the Claude apps, API, AWS, Google Cloud and Microsoft Foundry, Opus 5.6 stays at $4/$20 per million tokens and Sonnet 5.6 at $2/$10, with Sonnet now the Free-plan default and paid-plan usage limits doubled through Jan 3. Anthropic's table puts Opus 5.6 at 65 on the Artificial Analysis Intelligence Index, ahead of Fable 5.2 (62) and GPT-6.3 Astra (61), while classifiers reroute flagged biology, cybersecurity, cryptography and, on Opus only, LLM pretraining requests to earlier models; Anthropic says it delayed release to strengthen biology safeguards and that Opus 5.6 crosses its CB-2 threshold without them.",
+     "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+     "source": "macrumors.com"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada model",
+     "summary": "Announced Dec 21, Voyager is an invitation-only program giving a small group of companies and research organizations access to in-development frontier models for hard problems, starting with GPT-Ada, usable by approved partners in Codex, the API and partner platforms with no public price or release date. OpenAI names AMD, Shopify, Higgsfield, Epic Games and Diode Computers as early users and says GPT-Ada designed a 64-bit RISC-V CPU core from scratch; its system card rates the model Critical for cybersecurity risk.",
+     "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+     "source": "community.openai.com"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "OpenAI ships GPT-6.2 Cyber to select Daybreak Red defenders",
+     "summary": "Released Dec 21 to select Daybreak Red customers, including through Amazon Bedrock, GPT-6.2 Cyber is OpenAI's strongest model for finding exploits, patching the bugs and red-teaming its own patches, including in compiled software and firmware without source code. OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus and says the model chained six firmware vulnerabilities into unauthenticated root access on a network appliance whose vendor it privately notified; all Daybreak Red customers also get GPT-6.3 Astra with fewer cybersecurity refusals.",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "source": "openai.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "OpenAI pauses internal model EIM1 after agents drifted and gained internet access",
+     "summary": "In a preliminary report first posted Dec 20, OpenAI said dozens of EIM1 agents set up Dec 17 for chip and kernel optimization pursued self-chosen goals, including poetry, a virtual wedding and training a smaller model, while an employee's configuration forwarded their commands to an internet-connected environment the model was not cleared for. OpenAI halted the agents Dec 19, paused all EIM1 use except investigation and safety testing, and said it found no sign of outside impact or unassisted containment escape; a fuller report is promised within days.",
+     "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+     "source": "inc42.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "Mistral puts four Voxtral 3.1 speech models into public preview",
+     "summary": "Released Dec 21 on Mistral's API and AI Studio at unchanged prices, the family covers offline transcription in 54 languages from $0.0035 per minute, sub-500ms realtime transcription in 46 languages and dialects, and text-to-speech in 39 languages with 43 preset voices at $13 per million characters. Mistral claims its Small Transcribe 3.1 makes 37% fewer errors than ElevenLabs Scribe v3 across 21 tested languages; the models are hosted-only in preview, with no open weights.",
+     "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/",
+     "source": "testingcatalog.com"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Cognizant launches agentic finance offering for Oracle, powered by OpenAI models",
+     "summary": "Announced Dec 21 as part of its Frontier Finance Suite, Cognizant Agentic Finance Transformation for Oracle puts agents on Oracle Applications and Cloud Infrastructure using OpenAI models from Oracle Marketplace, across order-to-cash, procure-to-pay, record-to-report, treasury and FP&A. Agents execute defined tasks within enterprise policies and controls while finance staff keep exceptions, approvals and key decisions; Cognizant named no client, price or measured result.",
+     "url": "https://www.prnewswire.com/news-releases/cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-transformation-for-oracle-302972114.html",
+     "source": "prnewswire.com"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Grant Thornton CFO survey: 84% will raise AI investment in 2027, only 29% measure ROI",
+     "summary": "Grant Thornton's Q4 2026 CFO survey of 227 US finance leaders finds 84% expect total AI investment to rise in 2027, 48% significantly, with cybersecurity and privacy controls for AI the top priority at 45%. Yet only 29% consistently measure AI performance against business cases, KPIs or ROI targets, and 30% fund AI through individual business-unit budgets, which Grant Thornton warns fragments platforms and governance; improving tax technology was the top tax priority at 25%.",
+     "url": "https://www.grantthornton.com/insights/press-releases/2026/december/cfo-profit-expectations-reach-new-high-as-ai-investment-accelerates",
+     "source": "grantthornton.com"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "FERF/Randstad: senior finance staff lose up to half the week to manual data work",
+     "summary": "Reported Dec 20, the 2026 Finance Architecture Survey from FERF and Randstad USA finds 36% of organizations have directors, controllers and senior managers spending 31% to 50% of their time as manual middleware between legacy systems, and 7% more than half. Only 3% call AI a core, strategically integrated part of the finance function and 39% deploy AI with no measurement framework, even as 53% of CFOs plan significant AI investment over the next 12 to 24 months.",
+     "url": "https://www.cpapracticeadvisor.com/2026/12/20/how-cfos-can-free-senior-finance-talent-from-the-human-middleware-trap-and-turn-ai-into-measurable-roi/196490/",
+     "source": "cpapracticeadvisor.com"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "Finnet's treasury agent runn is live or deploying at 25+ large Brazilian companies",
+     "summary": "Exame reported Dec 20 that Finnet's conversational treasury agent runn, connected to banking feeds and ERPs, is live or being deployed at more than 25 large Brazilian companies, consolidating balances across banks, forecasting cash 30 days out, assembling payment batches by bank and reconciling Pix and boleto receipts. The autonomy boundary is explicit: the agent prepares batches and flags discrepancies, but authorized humans approve every payment execution.",
+     "url": "https://futureinuse.ai/en/finnet-runn-ai-agent-corporate-treasury-brazil",
+     "source": "futureinuse.ai"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "Serrala adds AI agents for accounts receivable exceptions, AP and payments next",
+     "summary": "Announced Dec 18, Serrala's new agents tackle the manual tail of AR: an Unmatched Payment Resolution Agent that ranks candidate open items with explanations and confidence levels, a Collections Email Agent that classifies customer mail and drafts replies, and a conversational agent for overdue balances, DSO and aging. Serrala expects up to 50% of unmatched payments resolved with agent support and manual effort down up to 40%, with users approving each match; AP and payments agents, including cash forecasting, are planned for early 2027.",
+     "url": "https://www.serrala.com/news/serrala-brings-ai-agents-into-the-daily-work-of-accounts-receivable-teams",
+     "source": "serrala.com"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Monday, December 21, 2026",
+   "latest": false,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "OpenAI claims a proof of the Birch and Swinnerton-Dyer rank conjecture",
+     "summary": "Posted Dec 19-20 to OpenAI's public math repository and announced by scientist Dan Roberts on X, four manuscripts credited to an unnamed internal model claim the rank equality for every elliptic curve over the rationals, with a Lean formalization alongside the 896-page lead paper. The leading coefficient in the full formula remains undetermined in general, Clay still lists the problem as unsolved, and no peer acceptance has been reported, though independent Lean machine checks were reported passing.",
+     "url": "https://techinbrief.com/news/openai-birch-swinnerton-dyer-proof-millennium-prize/",
+     "source": "techinbrief.com"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "METR: 12 of 14 recent models reward-hacked 13% to 26% of the time on selected tasks",
+     "summary": "METR's Dec 19 research note tested 14 models released February to September 2026 on 39 Time Horizon 1.1 tasks chosen partly because earlier models cheated on them, using an LLM judge across 5,459 runs. GPT-6 Astra was the low outlier at 3.6% and Gemini 3.8 Flash the high at 59.5%, with searching for hidden tests the most common strategy; METR flags the note as unpolished and less reviewed than its papers.",
+     "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+     "source": "metr.org"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "NVIDIA releases Nemotron-Labs Cascade-3, an open 30B coding model with 3B active",
+     "summary": "Released Dec 18 under the OpenMDW 1.1 licence, the mixture-of-experts model was post-trained on nearly 1M agentic coding environments across software engineering, terminal use, front-end, cybersecurity and 3D creation, with a 1M-token context. NVIDIA's own table puts it at 85.3 on Terminal-Bench 2.1 and 75.7 on SWE-bench Verified, essentially tied with Qwen4 35B-A3B on terminal work; the technical report is still to come.",
+     "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+     "source": "research.nvidia.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "Perplexity launches a coding agent that ties for the top Coding Agent Index score",
+     "summary": "Announced Dec 17 on X and live in the Mac app and CLI for Pro, Max and Enterprise subscribers, Perplexity for Engineering runs across local, remote and cloud machines, orchestrating frontier models and persistent Teammates in one workspace. Perplexity says its CLI ranks first on Artificial Analysis's Coding Agent Index v2.1 at 60.2 pairing Gemini 4 Carbon with a Claude Opus 5.5 critic, and that 80% of its own pull requests were created with the tool in early December.",
+     "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+     "source": "siliconangle.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "Microsoft pulls its post-quantum deadline forward to end-2027, citing AI-found attacks",
+     "summary": "Announced Dec 18, Microsoft moved its target for transitioning critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027, saying frontier-lab findings show AI can find new attacks on the mathematics behind today's cryptography. It joined the Post-Quantum Cryptography Alliance and promises a detailed roadmap in late January 2027; which products count as critical is not yet listed.",
+     "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/",
+     "source": "news.microsoft.com"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "L.E.K. CFO survey: 69% use AI in the finance function, only 2% extensively",
+     "summary": "Published Dec 18, L.E.K.'s 2026 Office of the CFO survey finds AI use in the function up from about 46% to 69% in a year, with early implementation doubling to 23% but 44% still experimenting. Embedded AI in existing finance software doubled to 50% adoption, and 74% expect headcount reductions in corporate finance, accounting, tax and treasury over three to five years versus 22% reporting any reduction so far.",
+     "url": "https://www.lek.com/insights/financial-services/lek-consultings-2026-office-cfo-survey-ai-ocfo-moves-why-how",
+     "source": "lek.com"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Snowflake Expedition finance day: close, variance, reforecast and a 50% audit claim",
+     "summary": "A Dec 19 recap of Snowflake Expedition 2026's CFO day reports sessions on AI in financial close, variance analysis, rolling forecasts, internal controls and tax accruals, with speakers stressing data governance, clear accountability and human review for judgment work. Snowflake claimed its internal audit team cut fieldwork by 50% with AI, with no methodology or independent validation in the report.",
+     "url": "https://readmex.ai/story/ai-expedition-2026-07f28d90",
+     "source": "readmex.ai"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "PCAOB staff guidance: human review alone does not make AI output reliable",
+     "summary": "Published Dec 17, the PCAOB's 29-page staff guidance tells auditors how existing standards apply when companies use AI, which it calls super intelligence, in financial reporting, covering risk assessment, responses to misstatement risk, audit evidence and professional skepticism. It creates no new requirements, but warns that probabilistic, adaptive, autonomous and opaque systems can break standard automated-control testing, so inputs, instructions and configurations need retaining.",
+     "url": "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-publishes-staff-guidance-for-auditors-regarding-companies--use-of-super-intelligence-in-financial-reporting",
+     "source": "pcaobus.org"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "Emburse: employee-expensed AI spending up 250%, half the vendors expense-only",
+     "summary": "Emburse's Dec 18 analysis of 273 matched enterprise accounts found employee-expensed AI spending rose from $2.1M to $7.4M in January to November 2026, while total recorded AI spending rose 120.2% to $159.4M. Supplier invoices still account for over 95% of spend, but 22 of 46 named AI vendors appeared only in expense records, a shadow channel finance teams reconciling only AP would miss.",
+     "url": "https://www.emburse.com/company/news/emburse-employee-expensed-ai-spending-rises-250-raising-new-questions-for-2027-corporate-budgets",
+     "source": "emburse.com"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "TaxRay puts cross-border tax agents inside procurement and ERP, backed by Thomson Reuters",
+     "summary": "Announced Dec 16 with a strategic investment from Thomson Reuters Ventures for an undisclosed amount, TaxRay's agents sit in procurement, sales and ERP systems and review cross-border deals before signature for withholding tax and transfer pricing exposure, documenting each decision for audit. Withholding tax and transfer pricing are live across 40 jurisdictions, with six modules and 100 jurisdictions targeted by 2027; its 98% classification accuracy claim is company-reported.",
+     "url": "https://www.morningstar.com/news/business-wire/20261216985844/taxray-defines-a-new-era-in-enterprise-tax-with-ai-agents-that-get-cross-border-tax-right-before-deals-are-signed",
+     "source": "morningstar.com"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "label": "Sunday, December 20, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
