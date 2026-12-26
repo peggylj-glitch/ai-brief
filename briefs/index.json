@@ -1,12 +1,99 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2026-12-26",
+   "label": "Saturday, December 26, 2026",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "Musk swaps Grok 4.8 to a 1.8T looped model, beta after Christmas",
+     "summary": "Elon Musk posted on X on Dec 24 that xAI will use its 1.8-trillion-parameter looped model for Grok 4.8 instead of the 1.7T unlooped build, saying the looped version far outperformed it in internal testing and is now in reinforcement learning, with at least a beta shortly after Christmas. A larger 3.6T looped model has started training with more unique data and about 20 days to completion, and no benchmarks, price or exact beta date were published.",
+     "url": "https://x.com/elonmusk/status/2136222634945790377",
+     "source": "x.com"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "Huang: NVIDIA will be a frontier AI model company, except in language",
+     "summary": "In a No Priors interview released Dec 22 and widely covered Dec 24-25, Jensen Huang said NVIDIA is becoming a frontier AI model company across five open-model lines: Nemotron for language, Cosmos for physical AI, GR00T for humanoid robotics, Alpamayo for driving and BioNeMo for biology. He claimed NVIDIA already defines the frontier in the four non-language lines, while in language Nemotron 4 should get close enough for partners such as Mistral, Perplexity and Cognition to pull ahead through post-training.",
+     "url": "https://productwatch.io/stories/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
+     "source": "productwatch.io"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "OpenAI adds seven internal models to its capability index, 5.7 agent workdays per researcher",
+     "summary": "OpenAI updated its research-acceleration report this week, adding seven previously undisclosed internal models through Dec 21 and reporting a 22-point gain on its capabilities index in 2026 versus 9 points in 2025. Researchers now average 5.7 agent workdays per day, up from 0.5, logged experiments per active experimenter are 2.83 times the 2025 baseline, and list-price daily spend fell 44% even as token use climbed.",
+     "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+     "source": "openai.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "DeepMind publishes Gemini 4 in Medicine evaluation across 12 benchmarks",
+     "summary": "Google DeepMind published a clinical evaluation of Gemini 4 across 12 medical benchmarks and six partner studies in genomics, wet-lab oncology and clinical care, reporting it topped 10 of the 12 benchmarks. The report says Gemini 4 flagged a potentially diagnostic genetic variant in an unsolved newborn case and caught 23 of 30 deliberately planted prescription errors, alongside audits of remaining limits.",
+     "url": "https://theindependentai.com/news/2026-12-25",
+     "source": "theindependentai.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "Mistral Vibe harness upgrade lifts Mistral 5 Nano from 31 to 42 with no weight change",
+     "summary": "One week after launching Mistral 5, Mistral released an upgraded harness for its Vibe coding agent that, on Mistral's own Artificial Analysis Coding Agent Index figures, lifts Mistral 5 Nano from 31 to 42 and Mistral 5 Flash from 43 to 47 using the exact same underlying models. The gain underlines how much coding-agent performance now comes from the surrounding harness and loop design rather than the base model alone.",
+     "url": "https://theindependentai.com/news/2026-12-25",
+     "source": "theindependentai.com"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Grant Thornton: 84% of finance leaders expect to spend more on AI in 2027",
+     "summary": "Grant Thornton's fourth-quarter survey of 227 US finance leaders, reported Dec 23, found 84% expect total AI investment to rise in 2027 and 48% expect a significant increase, as organizations shift AI from cost containment toward revenue growth. Half plan to fund it by combining new money with budget reallocations, 35% will reinvest savings from existing AI initiatives, and 30% fund AI through individual business-unit budgets, which Grant Thornton warns can fragment platforms and governance.",
+     "url": "https://www.cfo.com/news/90-of-cfos-predict-net-profit-growth-over-the-next-12-months/886519/",
+     "source": "cfo.com"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Pamarco: AI agents now do about 40% of month-end close tasks",
+     "summary": "Manufacturer Pamarco, with about 225 employees and seven legal entities, says AI agents built in Microsoft Copilot Studio on Dynamics 365 Finance now handle roughly 40% of its month-end close tasks, checking the close checklist hourly and emailing results while people keep judgment and review work. Its CIO also reports about 95% success coding non-purchase-order freight invoices, though the 40% counts tasks rather than hours and no before-and-after close duration was disclosed.",
+     "url": "https://modelsatwork.news/article/pamarco-225-person-manufacturer-ai-does-about-40-percent-of-month-end-close-tasks",
+     "source": "modelsatwork.news"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "PCAOB staff guidance turns clients' AI tools into an audit question",
+     "summary": "CPA Practice Advisor's Dec 23 guidance on the PCAOB staff's Dec 17 insights for auditors says finance teams should map where AI actually touches the close, reconciliations, estimates and controls, and keep each tool's 2026 inputs, outputs and settings before year-end fieldwork. The staff guidance is not a Board-approved rule and creates no new requirements, but it warns that vendor model updates can break last year's control evidence and that human review must be tested for precision, not just presence.",
+     "url": "https://www.cpapracticeadvisor.com/2026/12/23/your-clients-ai-tool-is-now-an-audit-question/196683/",
+     "source": "cpapracticeadvisor.com"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "BLS outlooks: FP&A tasks shift while bookkeeping clerk roles shrink 6%",
+     "summary": "A Dec 25 analysis of Bureau of Labor Statistics 2025-2035 outlooks notes financial managers are projected to grow 10% and financial analysts 7%, while bookkeeping, accounting and auditing clerks shrink 6% as software automates many of their tasks. For FP&A, exporting, cleaning and charting shrink while driver knowledge, budget-owner interviews and recommendations grow, and the projections cover all causes of change, not AI alone.",
+     "url": "https://evolvv.io/insights/which-finance-jobs-will-survive-ai",
+     "source": "evolvv.io"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "cfo.ai Ari builds live finance slide decks from the model",
+     "summary": "cfo.ai updated its Ari FP&A assistant on Dec 24 with a template that builds three to five live slides with headlines, charts and commentary directly from the finance model, plus a second template laying out the budget process with phase dates, owners and milestones. Live-linked decks cut the copy-paste step between forecast updates and board materials, though the launch note gives no customer or accuracy figures.",
+     "url": "https://www.newsprint.com/launches/L1YSAYB4X/",
+     "source": "newsprint.com"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "label": "Friday, December 25, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
