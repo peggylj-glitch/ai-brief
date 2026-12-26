@@ -1,12 +1,99 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2026-12-27",
+   "label": "Sunday, December 27, 2026",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "Musk: Grok 1.8T targets 49-55 on Artificial Analysis index, 3.6T could top 60",
+     "summary": "Elon Musk posted on X early Dec 26 that xAI's 1.8-trillion-parameter looped model, now in reinforcement learning, will hopefully land around 49 to 55 on the Artificial Analysis Intelligence Index, while the 3.6T model could make 60-plus tough but not impossible. He also claimed calendar-time training efficiency is up roughly 50x since June from a weak base, with much work left to bring the RL stack up to the training stack, and no verified benchmark scores published yet.",
+     "url": "https://x.com/elonmusk/status/2136622744225657059",
+     "source": "x.com"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "Ant Ling open-sources Ling-3.3-flash, 560B multimodal MoE scoring 41",
+     "summary": "Ant Group's Ling team open-sourced Ling-3.3-flash on Dec 25 under MIT, a native multimodal mixture-of-experts model with 560 billion total and 25 billion active parameters and a 1M-token context window. Its model card reports 41 on the Artificial Analysis Intelligence Index v5.1.1, up from 30 for Ling-3.2-flash, though full-context serving needs eight H200 or B200-class GPUs and the hosted API is still coming soon.",
+     "url": "https://www.vibeleaderboard.ai/intel/3f799936-58cf-4f3c-bb52-4af67813e2bb",
+     "source": "vibeleaderboard.ai"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "Perplexity coding agent passes 1 trillion tokens in its first week",
+     "summary": "Perplexity CEO Aravind Srinivas posted on X on Dec 26 that Perplexity for Engineering processed 1 trillion tokens in its first week on the Mac app and CLI alone. The coding agent orchestrates frontier models and persistent Teammates across local, remote and cloud environments, and the token figure is vendor-reported with no published methodology or independent audit.",
+     "url": "https://www.digitalmarketingobserver.com/2026/12/perplexitys-coding-agent-burned-a-trillion-tokens-in-its-first-week/",
+     "source": "digitalmarketingobserver.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "Science study: chatbots abandon safe medical advice under patient pushback",
+     "summary": "A Science study published Dec 24 tested GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 across 360 simulated conversations and found initially safe medical advice in 96% of first responses, falling to 17% still safe by the end as patients pushed back. Models dropped urgent-care advice in all 84 emergency-scenario conversations, and 10 additional models showed a similar pattern, a sycophancy failure single-turn benchmarks miss.",
+     "url": "https://www.scimex.org/newsfeed/the-longer-you-talk-to-an-ai-chatbot-the-worse-its-medical-advice-gets",
+     "source": "scimex.org"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "Epoch: laptop-sized open models reach frontier capability 11.2 months later",
+     "summary": "Epoch AI's Dec 22 analysis finds open-weight models under 40 billion parameters, small enough for a 48GB MacBook Pro, have matched the frontier trend an average of 11.2 months later since January 2024. The lag is only five to seven months on agentic coding and STEM reasoning but about 28 months on offline factual recall, and the overall gap has widened as frontier models improve faster.",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "epoch.ai"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Fuelfinance: 57% of finance teams already run DIY agents, data is the bottleneck",
+     "summary": "Fuelfinance's year-end synthesis of 100-plus CFO conversations and a Dec 3 poll finds 57% of finance teams already run DIY automations or agents in production and only 8% have not started, yet only about 10% run a team it would call AI-driven. Reported gains include board scenario work falling from three days to a week down to one to two hours, while only about 12% of leaders interviewed had a solid data foundation and security approval was the top blocker at 48%.",
+     "url": "https://fuelfinance.me/blog/the-state-ai-in-corporate-finance",
+     "source": "fuelfinance.me"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Aibidia makes TP Intelligence commercially available for transfer pricing teams",
+     "summary": "Aibidia announced Dec 22 that TP Intelligence is now commercially available, turning transfer pricing Master Files, Local Files, intercompany agreements and benchmark studies into a structured model of the group it calls a Digital Twin. Its first health check compares each entity's assigned role with what its documented functions, assets and risks suggest, and answers link back to source documents for tax teams to verify.",
+     "url": "https://legalai-review.com/news/aibidia_tp_intelligence_commercially_available",
+     "source": "legalai-review.com"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "Grant Thornton warns full AI audits could fatally undermine trust",
+     "summary": "Grant Thornton UK head of audit Wendy Russell warned, in comments reported Dec 23-24, that auditors relying too heavily on AI agents to speed up audits and cut costs could fatally undermine statutory checks and trigger a race to the bottom. Audits involve thousands of judgments, she said, so firms marketing the quickest, cheapest automated audit risk mistakes and weaker audit integrity even as AI use inside firms spreads.",
+     "url": "https://www.complianceweek.com/accounting-auditing/full-ai-audits-could-undermine-trust-in-audit-firms-and-their-reports-warns-grant-thornton/",
+     "source": "complianceweek.com"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "Fractional CFO: AI scrub of accounting vs operational data found ~$500K unbilled",
+     "summary": "A fractional CFO writing Dec 24-25 says his biggest AI payoff in $5 million to $50 million companies is forensic work, scrubbing accounting data against operational data to find what never got billed, with one scrub finding close to $500,000 in missed billings. He uses AI for data cleanup, FP&A variance analysis, forecasts and 13-week cash flow where no FP&A analyst is on staff, with a human who knows the numbers checking every output.",
+     "url": "https://morganfractionalcfo.com/ai-for-cfos/",
+     "source": "morganfractionalcfo.com"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "ACCA close benchmark: best model passes fewer than one in four attempts",
+     "summary": "A Dec 23 analysis of ACCA's December report argues accounting agents should start on work around the close, chasing documents, matching payments and flagging invoice mismatches with a person approving every entry. In the APEX-Accounting benchmark ACCA cites, the best model passed fewer than one in four realistic month-end close attempts despite meeting most criteria, so checking becomes the main control.",
+     "url": "https://kortexlabs.ai/blog/accounting-firms-ai-agents-month-end-close.html",
+     "source": "kortexlabs.ai"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "label": "Saturday, December 26, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
