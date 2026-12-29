@@ -1,12 +1,99 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2026-12-29",
+   "label": "Tuesday, December 29, 2026",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "China submits 81-article draft AI law for first reading",
+     "summary": "China's draft Artificial Intelligence Law went to the National People's Congress Standing Committee for a first review on Dec 28, Xinhua reported, with six chapters and 81 articles covering development, governance and international cooperation. It would create tiered regulation and legal liability for safety failures, but the full text, definitions and penalties are unpublished and a first reading is not passage.",
+     "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/",
+     "source": "technode.global"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "US AI chip export bill becomes law Jan 1 without Trump's signature",
+     "summary": "President Trump said Dec 27 he will not sign the Export Controls Modernization Act of 2026 but will let it move forward, so the bill passed unanimously by Congress becomes law on Jan 1. It requires location verification on exported advanced chips, tighter licensing for countries of concern including China, allied controls on chipmaking equipment, and congressional notice of certain China sales.",
+     "url": "https://www.thehindubusinessline.com/info-tech/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/article71863810.ece",
+     "source": "thehindubusinessline.com"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "Anthropic turns off hidden Claude Desktop device check after backlash",
+     "summary": "Anthropic engineer Addy Osmani confirmed on X Dec 27 that an encrypted Umber Finch module in Claude Desktop was a test on some accounts to catch account farms and resellers, said it did not read chats, and said the test is off. Developers confirmed the module was gone from Dec 28 builds, while Anthropic has not said how many accounts were covered or what metadata was kept.",
+     "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+     "source": "theregister.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "Mistral confirms intruder reached Vibe agent sandboxes from Nov 3-4",
+     "summary": "Mistral confirmed Dec 27 that an unidentified third party accessed a limited number of Vibe cloud sandboxes created Nov 3-4 and active during the attack, after emailing affected customers Dec 24. Source code, uploaded files, session history and any secrets in those workspaces may have been exposed, so affected users should rotate credentials and review GitHub activity; Mistral has not disclosed the entry route, discovery date or customer count.",
+     "url": "https://testedintelligence.com/mistral-vibe-sandbox-breach/",
+     "source": "testedintelligence.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "SK hynix starts HBM4E mass production for AI accelerators",
+     "summary": "SK hynix said Dec 27 it has completed development of HBM4E and begun early mass production of the 8-high 32GB stack, claiming over 16Gbps per pin and more than 20% better power efficiency than HBM4. The first output is production-grade units for customer qualification rather than proven volume shipments, with no customers, volumes or prices disclosed.",
+     "url": "https://www.morningstar.com/news/pr-newswire/20261226cn26747/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+     "source": "morningstar.com"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Run Finance launches agentic close platform on top of existing ERP",
+     "summary": "Run Finance, formerly Blue Onion, launched Dec 28 an agentic finance operations platform for e-commerce and retail brands that reconciles orders, payouts, fees and refunds, prepares month-end close entries with an audit trail, and posts to NetSuite, QuickBooks or Xero only with finance approval. It says more than 200 brands already use its data foundation, a vendor figure, and the pitch is clean data first rather than an ERP migration.",
+     "url": "https://www.globenewswire.com/news-release/2026/12/28/3427761/0/en/run-finance-launches-the-first-dedicated-finance-operations-platform-for-e-commerce-and-retail-brands-without-replacing-their-existing-erp.html",
+     "source": "globenewswire.com"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Levelpath Ranger named IDC Major Player in AI sourcing",
+     "summary": "Levelpath said Dec 28 its Ranger spend-management platform was positioned as a Major Player in IDC's 2026 MarketScape for AI-enabled sourcing applications. Ranger lets procurement teams build agents in plain language for sourcing, contract review, supplier onboarding, third-party risk and invoice matching, with permissions, human decision points and audit logs, a procurement pattern finance leaders can borrow for controls.",
+     "url": "https://markets.financialcontent.com/dailytimesleader/article/bizwire-2026-12-28-levelpath-named-a-major-player-in-the-idc-marketscape-for-worldwide-ai-enabled-sourcing-application",
+     "source": "markets.financialcontent.com"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "EY: agentic FP&A gives insight, humans still decide",
+     "summary": "EY global finance transformation leader Deirdre Ryan told CFO Dive, in a Dec 23 piece surfaced again Dec 28, that only 25% of CFOs lead investment decisions with uncertain or long-term outcomes and that 2027 AI plans need clearer ROI KPIs including governance, compliance and upskilling costs. She expects the biggest change in FP&A, where agentic tools speed competitor-response scenarios but people still act on the insight.",
+     "url": "https://www.cfodive.com/news/cfos-take-ownership-value-strategy-2027-ey/886734/",
+     "source": "cfodive.com"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "FP&A AI evidence check: use lags marketing, data eats 47% of effort",
+     "summary": "A Dec 27 evidence review of AI in FP&A software finds adoption well behind vendor claims: Gartner counted 59% of finance functions using AI, AFP found 23% of FP&A practitioners using it at least monthly, and 15% in the FP&A Trends survey expected agents within six months. Only 19% rated their data quality advanced while 47% of FP&A effort still goes to collecting and checking data, so treat AI as a tie-breaker behind data fit.",
+     "url": "https://financesoftwares.org/guides/ai-in-fpa-software/",
+     "source": "financesoftwares.org"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "Uniqus: finance fragments into agent guardrails, not one department",
+     "summary": "Uniqus's Enterprise 2030 CFO guide, published in late December, argues agentic AI will disaggregate planning, close, reporting and risk into business workflows while the CFO designs guardrails and owns accountability. It cites surveys finding 54% of finance leaders lead cross-enterprise AI capital allocation and 48% oversee AI trust, yet only 5% of leaders say processes are highly prepared for agents and 70% cite trust and governance as a barrier.",
+     "url": "https://uniqus.com/the-enterprise-2030-a-cfos-guide-to-agentic-ai-and-the-future-of-finance/",
+     "source": "uniqus.com"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "label": "Monday, December 28, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
