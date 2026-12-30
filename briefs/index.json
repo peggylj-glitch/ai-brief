@@ -1,12 +1,99 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2026-12-30",
+   "label": "Wednesday, December 30, 2026",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "Google's December roundup: Gemini Helium, Titanium and Nano Banana 3",
+     "summary": "Google published a Dec 29 recap of its December launches, led by Gemini Helium, which it says matches its top intelligence scores with over 40% fewer output tokens and is rolling out across the Gemini API, AI Studio and the Gemini app. It also lists Gemini Titanium, a frontier cybersecurity model rolling out to approved partners, Nano Banana 3 for object-level image editing, Lyria 4 music and full-duplex Gemini Live Duplex 1, all with company-reported performance and no independent validation in the post.",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "source": "blog.google"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "Grok 4.8 is a private beta, not a Dec 29 public launch",
+     "summary": "Elon Musk said Grok 4.8 is in private beta testing within SpaceX, Tesla and trusted partners, with no public launch date, and xAI's release notes still did not mention it when checked Dec 29. That deflates the Dec 28-29 launch rumor and means any benchmark chart circulating for 4.8 is not yet a product users can test.",
+     "url": "https://nowrap.ai/news/grok-4-8-launch-december-29-rumor-fact-check",
+     "source": "nowrap.ai"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "NVIDIA says it will be a frontier model company, Nemotron 4 due early 2027",
+     "summary": "Jensen Huang said on the No Priors podcast, covered Dec 26-29, that NVIDIA will be a frontier AI model company across five open families (Nemotron, Cosmos, GR00T, Alpamayo, BioNeMo), leading in four with language the exception. Partners including Perplexity, Mistral and Cognition adapt its base models, a first Nemotron 4 version is expected in early 2027, and no general-purpose NVIDIA chatbot is planned.",
+     "url": "https://dealroom.co/news/185343-nvidia-aims-to-be-a-frontier-ai-model-company-but-trails-in-language/",
+     "source": "dealroom.co"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "AWS previews Bedrock Managed Agents running OpenAI's Codex loop",
+     "summary": "AWS detailed on Dec 28 a preview of Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent harness as a managed, stateful Bedrock service while tool execution stays on compute the customer controls. Requests use IAM credentials with no OpenAI API key and no extra preview fee beyond model and AWS usage, in selected regions including N. Virginia, Ohio, Oregon and Mumbai.",
+     "url": "https://www.aitrove.ai/blog/aws-bedrock-managed-agents-openai-codex-harness-preview-2026",
+     "source": "aitrove.ai"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "OpenBMB releases MiniCPM-o 5.5 open weights for full-duplex multimodal",
+     "summary": "OpenBMB announced Dec 29 MiniCPM-o 5.5, an open-source full-duplex multimodal MoE model (35B total, about 3B active) under Apache 2.0, supporting tool calling during continuous audio-video interaction. It is a small, locally runnable counterpoint to the gated frontier launches, though independent benchmark results are not yet in.",
+     "url": "https://newaimodels.org/releases/2026-12",
+     "source": "newaimodels.org"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Fuelfinance: 57% of finance teams already run DIY agents, data is the blocker",
+     "summary": "Fuelfinance's late-December report from more than 100 CFO, controller and FP&A conversations in 2026 finds 57% of Dec 3 poll respondents already run DIY automations or agents in production and only 8% have not started, yet only about 10% of teams are AI-driven. Only about 12% had a solid data foundation, and reported wins include board scenario work falling from 3 days to a week down to 1-2 hours.",
+     "url": "https://fuelfinance.me/blog/the-state-ai-in-corporate-finance",
+     "source": "fuelfinance.me"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Cognizant puts OpenAI agents inside Oracle finance workflows",
+     "summary": "Cognizant's Agentic Finance Transformation for Oracle, announced Dec 21 and covered again Dec 28-29, embeds OpenAI models from Oracle Marketplace into Oracle Fusion across order-to-cash, procure-to-pay, record-to-report, treasury and FP&A. Agents execute defined tasks within enterprise policy limits while finance staff keep exceptions, approvals and major decisions, with no pricing, named customers or accuracy benchmarks disclosed.",
+     "url": "https://pivotnews.ai/finance/cognizant-pairs-openai-models-with-ai-agents-for-oracle",
+     "source": "pivotnews.ai"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "OneStream survey: 74% cut manual work, only 14% see enterprise value",
+     "summary": "A OneStream survey of 1,300 finance executives, reported Dec 28, found only 6% qualify as forward finance leaders and 52% remain followers, even though 74% said AI reduced manual work. Just 14% achieved enterprise value and decision impact, a useful check for FP&A leaders budgeting 2027 AI spend on productivity claims alone.",
+     "url": "https://archive.wearecollegetown.com/p/cfo-ticker-december-28-2026",
+     "source": "archive.wearecollegetown.com"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "Year-end AI review before 2027 budgets rise 15-16%",
+     "summary": "A Dec 29 guide urges finance teams to inventory every AI tool, license, pilot and agent with an owner and cost before setting 2027 budgets, citing a Gartner survey of 150 CFOs reported Dec 1 in which 92% expect higher AI budgets, up 15-16% on average. Gartner also found 54% plan to fund the increase with SG&A headcount and budget reductions, so keep, fix or stop decisions matter now.",
+     "url": "https://disruptionnow.com/blog/rollover-problem-year-end-ai-review/",
+     "source": "disruptionnow.com"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "Tipalti AP example: close from 18-19 days to 2.5, 60-75% touchless",
+     "summary": "In a Dec 23 CFO Dive webinar clip shared by Tipalti, AP and finance leader Jacqui Long said her AP close fell from 18 or 19 days to two and a half days, with 60-75% of spend now fully touchless. It is a single customer example from a vendor channel, but it shows the guardrail pattern finance teams cite: AI built inside their rules, with review before payments go out.",
+     "url": "https://www.linkedin.com/posts/tipalti_how-can-you-use-ai-in-a-way-that-you-can-activity-7541563493523746818-It24",
+     "source": "linkedin.com"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "label": "Tuesday, December 29, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
