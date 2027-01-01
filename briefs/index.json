@@ -1,12 +1,99 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2027-01-01",
+   "label": "Friday, January 1, 2027",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "Grok 5 opens in closed beta, scoring 60 on Artificial Analysis",
+     "summary": "SpaceX Super Intelligence (formerly xAI) opened Grok 5 to Ultra subscribers and approved testers on Dec 31, with beta API pricing reported at $1 per million input tokens and $3 per million output, half the $2/$6 list price. Artificial Analysis scored it 60 on its Intelligence Index, up from 34 for Grok 4.7 but behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61, so the leap is real on that index while Musk's claim of beating every public model on Tesla and SpaceX engineering tests remains unpublished and unchecked.",
+     "url": "https://aiintelreport.com/frontier-models/grok-5-beta-ultra-subscribers-access",
+     "source": "aiintelreport.com"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "Anthropic sued over Claude Desktop's hidden Umber Finch device check",
+     "summary": "Two paying subscribers filed a proposed class action on Dec 30 over Umber Finch, the device check Anthropic ran inside Claude Desktop from Dec 15 to 27 on fewer than 10% of personal accounts before switching it off. The 56-page complaint pleads 11 claims and alleges the app sought permission from Anthropic's servers rather than the computer's owner; Anthropic says it was a fraud-prevention test that did not read chats or documents, no class is certified, and it had not publicly responded to the suit by Dec 31.",
+     "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+     "source": "notebookcheck.net"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "DeepSeek V4.1 Flash tops CyberWarBench with a 23-cent simulated break-in",
+     "summary": "DeepSeek's open-weight V4.1-Flash-1214 averaged 33.43 of 100 on Thoughtful Lab's CyberWarBench attack tests, ahead of Qwen4 Max at 28.22, and reached a simulated deployment server in three of five attempts, one run costing 23 cents in about 24 minutes. Thirteen frontier models refused the offensive tasks, so the leaderboard covers only the 19 that played along, and the small Linux-only test networks with planted vulnerabilities mean this signals cheap capability, not reliable real-world intrusion.",
+     "url": "https://techlizard.com/deepseek-v4-1-flash-1214-tops-hacking-benchmark-while-13-frontier-models-refuse/",
+     "source": "techlizard.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "Gemini 3.8 and 3.6 Flash API prices double as introductory rates end",
+     "summary": "Google's paid Gemini 3.8 Flash and 3.6 Flash rates rose on Jan 1 from $0.75 to $1.50 per million input tokens and $3.75 to $7.50 per million output tokens, with batch, priority, cached-input and cache-storage tiers doubling in step and the free tier unchanged. This was a scheduled end to introductory pricing published months earlier, not a surprise hike, but any finance workflow built on Flash in December now costs twice as much per token, and Gemini 4 cache writes start costing 1.25x the input rate on Jan 12.",
+     "url": "https://llmsranked.com/news/gemini-3-8-flash-price-doubles/",
+     "source": "llmsranked.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "Artificial Analysis: three labs nearly sweep the speed-intelligence frontier",
+     "summary": "Artificial Analysis reported Dec 30-31 that nearly every model on its intelligence-versus-time-per-task frontier was released in December by just three labs, Anthropic, OpenAI and Google, with Claude Opus 5.6 smartest at an Intelligence Index of 65 but taking about 27 minutes per task. At the fast end, OpenAI's GPT-6 Luna finishes in 29 seconds, a roughly 55x spread that makes effort setting, not just model choice, the real buying decision.",
+     "url": "https://cryptobriefing.com/anthropic-openai-google-ai-frontier-december/",
+     "source": "cryptobriefing.com"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Fuelfinance: 57% of finance teams already run DIY agents, data is the blocker",
+     "summary": "Fuelfinance's late-December synthesis of more than 100 CFO, controller and FP&A conversations in 2026, plus a Dec 3 poll, finds 57% of finance teams already run DIY automations or agents in production and only 8% have not started, with reported gains such as board scenario work falling from days to 1-2 hours. Only about 12% of interviewed leaders had a solid data foundation, and 35% named scattered or unready data as the blocker, which puts data plumbing ahead of model selection for FP&A in 2027.",
+     "url": "https://fuelfinance.me/blog/the-state-ai-in-corporate-finance",
+     "source": "fuelfinance.me"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Deloitte: finance now leads 54% of enterprise AI capital allocation",
+     "summary": "Coverage on Dec 29 of Deloitte's Finance Trends 2027 survey of 1,434 finance leaders finds 54% now lead enterprise AI and technology capital allocation and 48% oversee AI trust and spend controls, while 60% expect AI costs and complexity to rise substantially through 2027. Comfort with agentic workflows is broad at 95% for at least some activities, but only 14% support full autonomy on critical decisions, and 42% say their agentic ambitions exceed current capabilities.",
+     "url": "https://hollandparker.com/blog/2026/12/29/what-cfos-are-prioritizing-in-2027/",
+     "source": "hollandparker.com"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "Finance agents spread, but autonomy stays narrow and governance lags",
+     "summary": "A Dec 30 synthesis of December research finds US enterprise adoption of AI agents in finance functions at 41% in 2026, up from 24% a year earlier, with treasury furthest along at 46% piloting or running live workflows and forecasting the workflow teams most want to hand to an agent next, ahead of close and reconciliation. The control gap is the story: only about 2% of UK financial services firms in the Bank of England's Dec 18 survey deploy agents with broad autonomy, and Bain found 77% of CFOs hit unexpected agentic AI costs while only 16% can forecast next quarter's AI bill within 10%.",
+     "url": "https://sergenta.ai/knowledge/finance-s-automation-surge-why-80-deployment-masks-a-deeper-ai-agent-problem",
+     "source": "sergenta.ai"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "FP&A agents are now the product, but pricing has gone opaque",
+     "summary": "A Dec 31 buyer's guide to AI FP&A and budgeting software for the January planning season finds agents replacing copilots as the unit of sale, from Cube's four FP&Agents for data, variance, forecast refresh and business partnering to Datarails, Pigment, Anaplan and Planful agent lines. The catch for budgeting is transparency: most vendors in the guide publish no price and route buyers to a demo or custom quote, so FP&A teams should demand per-seat and per-agent run costs before piloting.",
+     "url": "https://www.aitoolsforaccounting.com/blog/ai-fpa-budgeting-software-cpa-firms/",
+     "source": "aitoolsforaccounting.com"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "Tipalti: 74% use AI regularly in finance, only 4% let it act alone",
+     "summary": "Tipalti's State of AI in Finance survey of 500 finance professionals in the US, Canada and UK, released Dec 10 and covered again through late December, finds 74% use AI regularly for daily tasks, with invoice data capture at 67%, spend insights at 66% and fraud detection at 65%. Yet 54% have a human approve everything AI prepares on their highest-volume tasks, only 4% give it full autonomy, regular agentic use actually fell from 52% to 43% as experimentation rose, and just 49% can easily quantify ROI, down from 61%.",
+     "url": "https://tipalti.com/press/state-of-ai-in-finance-2026/",
+     "source": "tipalti.com"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "label": "Thursday, December 31, 2026",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
