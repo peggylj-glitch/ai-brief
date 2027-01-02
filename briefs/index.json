@@ -1,12 +1,99 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "title": "The AI Brief",
  "description": "A daily digest of frontier AI and AI in enterprise finance.",
  "editions": [
   {
+   "date": "2027-01-02",
+   "label": "Saturday, January 2, 2027",
+   "latest": true,
+   "items": [
+    {
+     "n": 1,
+     "section": "frontier",
+     "headline": "River-1-Base: 2.66T open weights built by four people in about 60 days",
+     "summary": "River AI, founded by former xAI co-founder Igor Babuschkin, released River-1-Base on Dec 31, a 2.66-trillion-parameter open-weight base model with 52.8 billion active parameters per token and a 1M-token context window, trained on 15.42 trillion tokens for roughly $7.5 million at an example GPU rate. It is a raw base checkpoint, not a chat model, the 5.32 TB weights need rack-scale hardware, and every benchmark so far is River's own, including admitted weakness on commonsense and multilingual recall.",
+     "url": "https://tech-insider.org/river-1-base-open-weights-2-66t-parameters-52-8b-active-four-person-team/",
+     "source": "tech-insider.org"
+    },
+    {
+     "n": 2,
+     "section": "frontier",
+     "headline": "New York's RAISE Act takes effect with six frontier labs registered",
+     "summary": "New York's Responsible AI Safety and Education Act took effect Jan 1, with Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence registered as large frontier developers with the state's DIGIT office inside the Department of Financial Services. Covered developers must report critical safety incidents within 72 hours, notify authorities within 24 hours of imminent risk, publish transparency reports for new frontier models, and large developers must publish safety frameworks and file quarterly catastrophic-risk assessments.",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+     "source": "governor.ny.gov"
+    },
+    {
+     "n": 3,
+     "section": "frontier",
+     "headline": "Jeffries calls for a pause on advanced AI development",
+     "summary": "Incoming House Speaker Hakeem Jeffries told the Financial Times, in an interview published Jan 1 and reported by Reuters, that development of the most advanced AI models should be slowed and paused until safety is centered, while saying he is watching AI bubble risks. The call is not a bill and sets no model threshold, length or enforcement mechanism, but it lands ahead of the Feb 9 House hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX.",
+     "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+     "source": "reuters.com"
+    },
+    {
+     "n": 4,
+     "section": "frontier",
+     "headline": "Anthropic removed a second hidden Claude tool, Glistening Summit",
+     "summary": "Axios reported Jan 1 that Anthropic quietly removed Glistening Summit, a second device-check tool in Claude Desktop for Mac and Windows, two days after ending the Umber Finch test on Dec 27, and that its code checked graphics hardware, looked for automation signs and built a device fingerprint. Anthropic also admitted it unintentionally sent chat titles to fraud vendor Sift since June 2024, and Axios found the app sends Sift a device ID before sign-in, which makes vendor data-flow review the practical issue for finance teams using desktop AI apps.",
+     "url": "https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/",
+     "source": "stockanalysis.com"
+    },
+    {
+     "n": 5,
+     "section": "frontier",
+     "headline": "OpenAI posts 55 math manuscripts claiming a Grand Riemann proof",
+     "summary": "OpenAI merged 55 new manuscripts into its public openai/math repository late on Dec 31, including a 39-paper, 19,125-page series claiming the Grand Riemann Hypothesis and Generalized Ramanujan Conjecture for GL(n) over number fields, plus Navier-Stokes blowup and cosmic-censorship results, all credited to an unnamed internal model. None is peer reviewed and OpenAI calls the repository raw research data, though an outside Lean check of the eleven number-theory challenge statements passed all 88 checks on Jan 1, so the formal statements check out while the mathematics still awaits specialist review.",
+     "url": "https://aiseeker.dev/en/news/openai-grand-riemann-langlands-navier-stokes-claims/",
+     "source": "aiseeker.dev"
+    },
+    {
+     "n": 6,
+     "section": "finance",
+     "headline": "Senior finance staff fix data up to half the week, only 11% got time back from AI",
+     "summary": "The FEI research foundation's 2026 Finance Architecture Survey of 116 senior US finance executives, covered Dec 30, finds 36% of organizations have directors, controllers and senior managers spending 31-50% of their time on manual data intervention and another 7% over half, with 40% running a monthly close of seven days or longer. While 53% plan a significant or substantial share of tech budget for AI in the next 12-24 months, only 11% report measurable reclaimed capacity, 39% have no framework to track performance, and just 3% call AI core to finance.",
+     "url": "https://www.businessfinanceweekly.com/resources/fintech/controllers-lose-up-to-half-the-week-fixing-data-ai-helps-11-percent",
+     "source": "businessfinanceweekly.com"
+    },
+    {
+     "n": 7,
+     "section": "finance",
+     "headline": "Coupa's four procurement and payment agents reach January GA",
+     "summary": "Coupa's January 2027 release brings four agents to general availability for procurement and finance: buying-policy compliance checks in the cart, autonomous tail-spend negotiation, payment batch approval under finance-set rules, and contract interrogation, plus LLM document processing for files up to 150 pages. Coupa's own research shows the adoption gap the controls are meant to close: 72% of surveyed leaders would let agents create or update transactions, while fewer than 1% say an agent already does so in live operations.",
+     "url": "https://www.srmtoday.com/coupa-sets-customer-controls-on-ai-agents-handling-procurement-and-finance-tasks/",
+     "source": "srmtoday.com"
+    },
+    {
+     "n": 8,
+     "section": "finance",
+     "headline": "Microsoft's Business Central Copilot bundles start Jan 1, agents billed separately",
+     "summary": "Microsoft's Dynamics 365 Business Central plus Copilot Business bundles launched Jan 1 at $95 per user per month for Essentials and $125 for Premium, saving $6 a seat against separate pricing for organizations up to 300 seats, but excluding Microsoft 365 apps and autonomous Payables, Sales Order and Expense agents, which stay on Copilot Credits. With credit capacity packs rising from $200 to $250 and a default pay-as-you-go ceiling of $40 per user per month planned for Q1 purchases, the consumption line can dwarf the bundle discount unless finance caps it in advance.",
+     "url": "https://www.databasin.ai/news/business-central-copilot-bundles-january-2027/",
+     "source": "databasin.ai"
+    },
+    {
+     "n": 9,
+     "section": "finance",
+     "headline": "January FP&A platform picks: Anaplan leads, Board surges in AI recommendations",
+     "summary": "The January 2027 Gane Index, which asked fourteen AI assistants six ways each which FP&A software an enterprise should buy, gives Anaplan 39% of first picks for a 5,000-person company, down from 45% in December, with Board jumping to 16% and Workday Adaptive Planning at 10%. This measures what AI assistants recommend, not what finance teams run, but it is a useful signal of which FP&A shortlists buyers will hear first in January planning season, and how fast those answers move month to month.",
+     "url": "https://www.gane.ai/index/finance/planning/fpa-platforms/2027-01/enterprise",
+     "source": "gane.ai"
+    },
+    {
+     "n": 10,
+     "section": "finance",
+     "headline": "Microsoft internal audit splits SOX change testing between two agents",
+     "summary": "Microsoft's internal audit and Finance IT teams describe a SOX change-management testing design with two agents: one extracts tester, approver and dates from change tickets into a standard table with pass or fail logic pre-populated, and a second marks where each value appears in the source evidence for reviewer inspection. Microsoft reports 850 hours and $185,000 saved annually without publishing its method, so the transferable lesson is the evidence-annotation step, which keeps agent output auditable rather than asking reviewers to trust extraction alone.",
+     "url": "https://www.parkington.io/blog/microsoft-sox-change-testing-ai-agents",
+     "source": "parkington.io"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "label": "Friday, January 1, 2027",
-   "latest": true,
+   "latest": false,
    "items": [
     {
      "n": 1,
